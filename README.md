@@ -57,16 +57,7 @@
 ## 📊 Mes statistiques GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ELMIR-Ilyasse&show_icons=true&theme=tokyonight&hide_border=true&locale=fr&count_private=true" alt="stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ELMIR-Ilyasse&layout=compact&theme=tokyonight&hide_border=true&locale=fr" alt="langages" />
-</p>
-
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=ELMIR-Ilyasse&theme=tokyonight&hide_border=true&locale=fr" alt="streak" />
-</p>
-
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ELMIR-Ilyasse&theme=tokyo-night&hide_border=true&area=true" alt="activité" />
 </p>
 
 ---
